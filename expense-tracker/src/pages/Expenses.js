@@ -157,7 +157,7 @@ const Expenses = () => {
       // 2. Creează și descarcă local fișierul CSV în browser pentru utilizator
       const csvRows = [];
       // Header-ul identic cu cel din backend
-      csvRows.push(["Nume", "numele categoriei", "Suma", "expenseDate-ul", "descriere"].join(","));
+      csvRows.push(["Nume", "Categorie", "Suma", "Data", "Descriere"].join(","));
       
       for (const exp of expenses) {
         const category = categoryMap[String(exp.categoryId)];
